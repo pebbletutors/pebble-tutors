@@ -173,10 +173,10 @@ const levelGroups=l=>LV(l).comps.map(g=>GRP[g.id]);
 const TOTAL={topics:levelTopics('alevel').length,qs:Object.values(TOP).reduce((a,t)=>a+t.qs.length,0),cards:Object.values(TOP).reduce((a,t)=>a+t.cards.length,0)};
 
 const PLANS=[
- {id:'revise',name:'Revise',price:5,c:'var(--sky)',lessons:0,blurb:'Self-study for every OCR topic.',f:['Full topic library with key points','Focus areas tracked from every quiz answer','Flashcard decks and your own cards','Past paper and practice-set links','Progress for student and parent']},
+ {id:'revise',name:'Revise',price:15,c:'var(--sky)',lessons:0,blurb:'Self-study for every OCR topic.',f:['Full topic library with key points','Focus areas tracked from every quiz answer','Flashcard decks and your own cards','Past paper and practice-set links','Progress for student and parent']},
  {id:'tutor',name:'Tutor',price:85,c:'var(--brand)',lessons:4,hot:true,blurb:'Weekly live lessons with Mudassar.',f:['Everything in Revise','4 × 1-hour live lessons a month','Lessons aimed at your weakest topics','Monthly progress report to parents']},
  {id:'intensive',name:'Intensive',price:155,c:'var(--coral)',lessons:8,blurb:'Twice-weekly, for exam season.',f:['Everything in Revise','8 × 1-hour live lessons a month','Priority booking','Marked practice papers']},
- {id:'coursework',name:'Coursework',price:45,c:'var(--mint)',lessons:0,nea:true,blurb:'A Level NEA programming project.',f:['Everything in Revise','NEA stage planner (H446 03/04)','2 coursework check-ins a month','Written feedback on each stage','Can be added to any plan']}];
+ {id:'coursework',name:'Coursework',price:55,c:'var(--mint)',lessons:0,nea:true,blurb:'A Level NEA programming project.',f:['Everything in Revise','NEA stage planner (H446 03/04)','2 coursework check-ins a month','Written feedback on each stage','Can be added to any plan']}];
 const P=id=>PLANS.find(p=>p.id===id);
 const NEA=[['Analysis',['Problem identified and why it suits a computational approach','Stakeholders identified','Existing solutions researched','Essential features and limitations listed','Hardware and software requirements','Measurable success criteria']],
 ['Design',['Problem decomposed into smaller parts','Solution structure and algorithms described','Usability features planned','Key variables, data structures and validation','Test data for development and post-development']],
